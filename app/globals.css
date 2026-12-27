@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+:root { color-scheme: dark; --bg: #090909; --panel: #101010; --line: #252525; --muted: #858585; --text: #f3f3f3; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: Arial, Helvetica, sans-serif; }
+button, input, textarea, select { font: inherit; }
+::selection { background: #eee; color: #090909; }
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #333; border-radius: 8px; }
+.tool-input { width: 100%; min-height: 150px; resize: vertical; border: 1px solid var(--line); border-radius: 8px; background: #0b0b0b; padding: 13px; color: #eee; outline: none; font: 13px/1.65 ui-monospace, SFMono-Regular, Menlo, monospace; }
+.tool-input:focus, .field:focus { border-color: #777; }
+.field { width: 100%; border: 1px solid var(--line); border-radius: 7px; background: #0b0b0b; padding: 10px 12px; color: #eee; outline: none; }
+.action { display: inline-flex; align-items: center; justify-content: center; gap: 7px; border: 1px solid #383838; border-radius: 7px; padding: 8px 12px; background: #171717; color: #eee; font-size: 12px; transition: background .15s,border-color .15s; }
+.action:hover { background: #242424; border-color: #666; }
+.action-primary { background: #eee; border-color: #eee; color: #090909; }
+.action-primary:hover { background: #ccc; }
+.nav-item { display: flex; width: 100%; align-items: center; gap: 10px; padding: 9px 10px; border-radius: 7px; color: #999; text-align: left; font-size: 13px; }
+.nav-item:hover, .nav-item.active { background: #1b1b1b; color: #fff; }
